@@ -280,7 +280,7 @@
     <div id="splash-overlay">
         <div class="splash-content">
             <div class="splash-logo">DE-I APP</div>
-            <p style="color: #a4b0be; font-size: 1.1rem;">Welcome to the Next-Gen Portal experience built on GitHub Pages.</p>
+            <p style="color: #a4b0be; font-size: 1.1rem;">Welcome to the Next-Gen Portal experience built on GitHub Pages, Search/edit business profile with key word</p>
             <button class="splash-btn" onclick="closeSplash()">Launch App Experience</button>
         </div>
     </div>
